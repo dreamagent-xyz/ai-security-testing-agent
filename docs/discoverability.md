@@ -19,7 +19,7 @@ Publish a real, redacted walkthrough on an app you own; show its configured scop
 
 Suggested share text:
 
-> AI Security Testing Agent: an open-source SKILL.md workflow for verified debug APKs, ADB live app testing, Flutter/Kotlin review, and local or staging web/API assessments. Includes scope checks, reproducible evidence, resumable state, and offline validation helpers. https://github.com/vikrant-project/ai-security-testing-agent
+> AI Security Testing Agent: an open-source SKILL.md workflow for verified debug APKs, ADB live app testing, Flutter/Kotlin review, and local or staging web/API assessments. Includes scope checks, reproducible evidence, resumable state, and offline validation helpers. https://github.com/dreamagent-xyz/ai-security-testing-agent
 
 Suggested hashtags: `#AISecurity #AgentSkills #AndroidSecurity #Flutter #Kotlin #APISecurity #SecurityTesting`
 

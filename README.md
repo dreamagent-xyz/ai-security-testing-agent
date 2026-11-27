@@ -6,7 +6,7 @@
 
 **Debug APK security testing · ADB live testing · Flutter & Kotlin review · Staging website & API assessments**
 
-[![Validate](https://github.com/vikrant-project/ai-security-testing-agent/actions/workflows/validate.yml/badge.svg)](https://github.com/vikrant-project/ai-security-testing-agent/actions/workflows/validate.yml)
+[![Validate](https://github.com/dreamagent-xyz/ai-security-testing-agent/actions/workflows/validate.yml/badge.svg)](https://github.com/dreamagent-xyz/ai-security-testing-agent/actions/workflows/validate.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-22c55e.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776ab.svg)](scripts/testing_support.py)
 [![Debug APKs only](https://img.shields.io/badge/Android-debug%20APKs%20only-14b8a6.svg)](references/android.md)
@@ -54,7 +54,7 @@ Coverage planning draws on [OWASP MASVS](https://mas.owasp.org/MASVS/), [MASTG](
 ### 1. Get the skill
 
 ```bash
-git clone https://github.com/vikrant-project/ai-security-testing-agent.git
+git clone https://github.com/dreamagent-xyz/ai-security-testing-agent.git
 cd ai-security-testing-agent
 ```
 
@@ -250,4 +250,4 @@ Repository topics, descriptive documentation, and relevant links help discovery.
 
 ## License
 
-[MIT](LICENSE) · Maintained by [vikrant-project](https://github.com/vikrant-project).
+[MIT](LICENSE) · Maintained by [dreamagent-xyz](https://github.com/dreamagent-xyz).
